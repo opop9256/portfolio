@@ -1,0 +1,22 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+header{position:sticky;top:0;z-index:5;height:60px;background:var(--bg);display:flex;justify-content:center;align-items:center}
+.logo img{height:38px}body[style*="--fg:#fff"] .logo img{filter:invert(1)}
+details{position:absolute;right:4.4%;top:14px}summary{list-style:none;cursor:pointer;width:32px;height:32px;display:grid;place-items:center}
+summary::-webkit-details-marker{display:none}
+summary i,summary i::before,summary i::after{display:block;width:13px;height:2px;background:var(--fg);content:""}
+summary i{position:relative}summary i::before,summary i::after{position:absolute;top:-4px}summary i::after{top:4px}
+nav{position:absolute;right:0;top:40px;background:#fff;color:#000;border:1px solid #ddd;width:max-content;min-width:200px}
+nav a{display:block;padding:12px 20px;font-size:14px}nav a:hover{background:#f2f2f2}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);width:91.2%;max-width:1400px;margin:0 auto;padding-bottom:60px}
+.grid a{position:relative;overflow:hidden;aspect-ratio:1;transition:transform .15s;-webkit-tap-highlight-color:transparent}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.grid span{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:16px;background:rgba(0,0,0,.45);color:#fff;font-size:18px;opacity:0;transition:opacity .3s}
+.grid a:hover img,.grid a:focus-visible img{transform:scale(1.05)}.grid a:hover span,.grid a:focus-visible span,.grid a:active span{opacity:1}
+.grid a:active{transform:scale(.97)}
+@media(hover:none){.grid a:not(:active) span{opacity:0}.grid a:not(:active) img{transform:none}}
+.detail{max-width:1200px;margin:0 auto}.detail img{width:100%;height:auto}
+footer{display:flex;justify-content:center;gap:40px;padding:48px 16px;font-size:14px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
